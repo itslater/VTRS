@@ -50,8 +50,8 @@ IPAddress subnet(255, 255, 255, 0);
 IPAddress MQTT_HOST(10, 0, 0, 1);
 //Port that we are connecting to for Raspberry Pi
 const int MQTT_PORT = 1883;
-const char* MQTT_USER = "devices";
-const char* MQTT_PASS = "VTRSP@ssw0rd";
+const char* MQTT_USER = "placeholder";
+const char* MQTT_PASS = "placeholder";
 
 //Redundant variable, keeping it in for documentation's sake
 const int ALERT_PIN = 7;
